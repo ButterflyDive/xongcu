@@ -1,0 +1,39 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts (C++ / Visual Studio)
+gui/build/
+gui/out/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+
+# PangYa game assets are COPYRIGHTED (Ntreev/GamePot) - NEVER commit them
+*.pak
+*.pet
+*.mpet
+*.apet
+*.bpet
+*.dds
+*.jpg
+updatelist*
+ProjectG*
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# C++ app source is CLOSED - only the compiled .exe is distributed
+gui/
+*.cpp
+*.cxx
+src/*.h
